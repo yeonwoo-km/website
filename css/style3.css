@@ -1,0 +1,170 @@
+.contact,
+.contact * {
+    box-sizing: border-box;
+}
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: 1024px;
+    position: relative;
+}
+.frame-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: stretch;
+    flex-shrink: 0;
+    height: 1024px;
+    position: relative;
+}
+.desktop-1 {
+    background: #000000;
+    flex-shrink: 0;
+    width: 1440px;
+    height: 1024px;
+    position: relative;
+    overflow: hidden;
+}
+.yeonwoo-kim {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-ExtraBold", sans-serif;
+    font-size: 50px;
+    font-weight: 800;
+    position: absolute;
+    left: 60px;
+    top: 60px;
+    width: 412px;
+    height: 80px;
+}
+.frame-4 {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 890px;
+    top: 70px;
+}
+.home {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    position: relative;
+}
+.frame-3 {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 1203px;
+    top: 70px;
+}
+.about {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    position: relative;
+}
+.frame-12 {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    width: 133px;
+    position: absolute;
+    left: 1032px;
+    top: 70px;
+}
+.contact2 {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    position: relative;
+}
+.reach-out-to-the-course-team-for-support-or-inquiries {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    position: absolute;
+    left: calc(50% - 660px);
+    top: 331px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.yeonwoo-kim-university-of-maryland-fall-2025 {
+    color: #ffffff;
+    text-align: center;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+    top: 885px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contact-us {
+    color: #ffffff;
+    text-align: center;
+    font-family: "Montserrat-Bold", sans-serif;
+    font-size: 70px;
+    font-weight: 700;
+    position: absolute;
+    left: 60px;
+    top: calc(50% - 302px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.professor-contact-paul-t-shapiro-pshapiro-umd-edu {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 20px;
+    line-height: 50px;
+    font-weight: 400;
+    position: absolute;
+    left: 60px;
+    top: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.ta-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 20px;
+    line-height: 50px;
+    font-weight: 400;
+    position: absolute;
+    left: 60px;
+    top: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}

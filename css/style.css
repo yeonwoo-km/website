@@ -1,0 +1,172 @@
+.home,
+.home * {
+    box-sizing: border-box;
+}
+.home {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: 1024px;
+    position: relative;
+}
+.desktop-1 {
+    background: #000000;
+    flex-shrink: 0;
+    width: 1440px;
+    height: 1024px;
+    position: relative;
+    overflow: hidden;
+}
+.yeonwoo-kim {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-ExtraBold", sans-serif;
+    font-size: 45px;
+    font-weight: 800;
+    position: absolute;
+    left: 60px;
+    top: 60px;
+    width: 412px;
+    height: 80px;
+}
+.frame-4 {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 890px;
+    top: 70px;
+}
+.home2 {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    position: relative;
+}
+.frame-3 {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 1203px;
+    top: 70px;
+}
+.about {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    position: relative;
+}
+.frame-2 {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 153px;
+    position: absolute;
+    left: 1022px;
+    top: 60px;
+}
+.frame-1 {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+}
+.contact {
+    color: #ffffff;
+    text-align: left;
+    font-family: "Inter-Regular", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    position: relative;
+}
+.let-s-create-a-website-design {
+    color: #ffffff;
+    text-align: center;
+    font-family: "Montserrat-Bold", sans-serif;
+    font-size: 72px;
+    font-weight: 700;
+    position: absolute;
+    left: 50%;
+    translate: -50% -50%;
+    top: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.today-let-s-create-a-sample-website-design-in-figma-and-export-its-corresponding-html-and-css-codes {
+    color: #ffffff;
+    text-align: center;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+    top: 616px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.rectangle-1 {
+    background: #a8ff35;
+    border-radius: 50px;
+    border-style: solid;
+    border-color: #000000;
+    border-width: 1px;
+    width: 180px;
+    height: 57px;
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+    top: 674px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.get-started {
+    color: #000000;
+    text-align: center;
+    font-family: "Montserrat-Bold", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+    top: 689px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.yeonwoo-kim-university-of-maryland-fall-2025 {
+    color: #ffffff;
+    text-align: center;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+    top: 885px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
